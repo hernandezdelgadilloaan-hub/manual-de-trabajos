@@ -75,3 +75,4 @@ Luego abra manual.docx, actualice los índices y exporte a PDF.
 Las versiones se identifican con tags (v0.1, v0.5, v1.0...).
 
 Vea CHANGELOG.md para el detalle de cambios.
+Version revisada.
